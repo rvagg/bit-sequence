@@ -1,3 +1,9 @@
+## [2.0.4](https://github.com/rvagg/bit-sequence/compare/v2.0.3...v2.0.4) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#32](https://github.com/rvagg/bit-sequence/issues/32)) ([3a188ef](https://github.com/rvagg/bit-sequence/commit/3a188efdc6d4c4d9246b8875d98fe7f73a2de269))
+
 ## [2.0.3](https://github.com/rvagg/bit-sequence/compare/v2.0.2...v2.0.3) (2026-12-01)
 
 ### Trivial Changes
