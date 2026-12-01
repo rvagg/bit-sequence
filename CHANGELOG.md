@@ -1,3 +1,9 @@
+## [2.0.3](https://github.com/rvagg/bit-sequence/compare/v2.0.2...v2.0.3) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#31](https://github.com/rvagg/bit-sequence/issues/31)) ([5036373](https://github.com/rvagg/bit-sequence/commit/50363735880578464968df255040df61bcdffb39))
+
 ## [2.0.2](https://github.com/rvagg/bit-sequence/compare/v2.0.1...v2.0.2) (2026-11-25)
 
 ### Trivial Changes
